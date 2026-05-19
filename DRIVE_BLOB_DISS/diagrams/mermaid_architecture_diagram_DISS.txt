@@ -1,0 +1,23 @@
+flowchart TD
+
+A[Raw Datasets<br>Supply Chain + Logs] --> B[Google Drive<br>Blob Storage]
+
+B --> C[Google Colab]
+
+C --> D[Load Data using PySpark]
+
+D --> E[MAP Phase<br>Cleaning + Transformation + Filtering]
+
+E --> F[REDUCE Phase<br>Aggregation + Analysis]
+
+F --> K[Research Question <br>Analysis graphs]
+
+K --> J
+
+F --> G[SQLite Database]
+
+G --> H[Export CSV]
+
+H --> I[Tableau Dashboards]
+
+I --> J[Meaningful charts]
